@@ -12,46 +12,46 @@ records.
 
 ## 🚀 Features
 
--   Add new patient records\
--   View all patient details in tabular format\
--   Search patient by ID\
--   Display hospital information\
--   Sort hospitals based on number of beds\
+-   Add new patient records
+-   View all patient details in tabular format
+-   Search patient by ID
+-   Display hospital information
+-   Sort hospitals based on number of beds
 -   Persistent data storage using file handling
 
 ------------------------------------------------------------------------
 
 ## 🛠️ Technologies Used
 
--   Language: C\
+-   Language: C
 -   Concepts: Structures, File Handling, Arrays, Sorting, Functions
 
 ------------------------------------------------------------------------
 
 ## 📂 File Structure
 
-hospital.c → Main source code\
+hospital.c → Main source code
 patient.dat → Data file (auto-created)
 
 ------------------------------------------------------------------------
 
 ## ▶️ How to Run
 
-Step 1: Compile the program\
+Step 1: Compile the program
 gcc hospital.c -o hospital
 
-Step 2: Run the program\
+Step 2: Run the program
 ./hospital
 
 ------------------------------------------------------------------------
 
 ## 📋 Menu Options
 
-1.  Add Patient\
-2.  View All Patients\
-3.  Search Patient\
-4.  View Hospitals\
-5.  Sort Hospitals by Beds\
+1.  Add Patient
+2.  View All Patients
+3.  Search Patient
+4.  View Hospitals
+5.  Sort Hospitals by Beds
 6.  Exit
 
 ------------------------------------------------------------------------
@@ -59,11 +59,11 @@ Step 2: Run the program\
 ## 💡 How It Works
 
 -   Patient data includes:
-    -   ID, Name, Age, Gender\
-    -   Blood Group, Disease, Doctor\
-    -   Contact Number\
--   Data is stored in a binary file (patient.dat)\
--   Hospitals are predefined in the system\
+    -   ID, Name, Age, Gender
+    -   Blood Group, Disease, Doctor
+    -   Contact Number
+-   Data is stored in a binary file (patient.dat)
+-   Hospitals are predefined in the system
 -   Sorting is done based on number of beds
 
 ------------------------------------------------------------------------
@@ -77,17 +77,17 @@ patient and hospital data using basic C programming concepts.
 
 ## 🔮 Future Improvements
 
--   Update and delete patient records\
--   Add more hospital data dynamically\
--   Implement GUI version\
--   Add billing system\
+-   Update and delete patient records
+-   Add more hospital data dynamically
+-   Implement GUI version
+-   Add billing system
 -   Store hospital data in files
 
 ------------------------------------------------------------------------
 
 ## 👨‍💻 Author
 
-Your Name
+Mantasha Naaz
 
 ------------------------------------------------------------------------
 
